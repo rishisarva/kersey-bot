@@ -1,0 +1,12 @@
+{
+  "name": "jersey-bot",
+  "version": "1.0.0",
+  "description": "Telegram jersey poster",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
